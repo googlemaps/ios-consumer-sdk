@@ -72,7 +72,7 @@ the [SLA](https://cloud.google.com/maps-platform/terms/sla), or the
 Google Maps Platform services used by the library remain subject to the Google
 Maps Platform Terms of Service).
 
-This repositiory adheres to [semantic versioning](https://semver.org/) to
+This repository adheres to [semantic versioning](https://semver.org/) to
 indicate when backwards-incompatible changes are introduced.
 
 -   For issues with the Consumer SDK for iOS, please
